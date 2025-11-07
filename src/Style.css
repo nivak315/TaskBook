@@ -1,0 +1,246 @@
+body {
+  margin: 0;
+}
+
+.app {
+  width: 100%;
+  margin: 0 auto;
+}
+
+header {
+  background-color: #7e79795f;
+  text-align: center;
+  padding: 25px 0;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #1e3a8a;
+  margin-top: 0;
+}
+
+header p {
+  font-size: 1.5rem;
+  color: #3564af;
+  margin-bottom: 0;
+}
+
+.task-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 3.5rem;
+  background-color: #5856565f;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: nowrap; /* keep input + button together */
+}
+
+.task-input {
+  padding: 20px;
+  font-size: large;
+  border: none;
+  border-radius: 8px;
+  width: 35lh;
+  color: #3564af;
+}
+
+.task-input::placeholder {
+  color: #1e3a8a;
+  font-size: large;
+}
+
+.add-btn {
+  padding: 12px 24px;
+  background-color: #3564af;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: large;
+}
+
+.add-btn:hover {
+  background: #3564af;
+  transform: scale(1.05);
+  transition-duration: 0.3s;
+  box-shadow: 0 12px 18px 0 rgba(53, 100, 175, 0.6);
+}
+
+.select-group {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-left: -170px;
+  width: 100%; /* This forces it to take full width → new line */
+}
+
+.select-group label {
+  padding-top: 15px;
+  font-size: 22px;
+  color: #1e3a8a;
+}
+
+select {
+  margin-left: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3564af;
+  font-size: large;
+  min-width: 120px;
+  color: white;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  background-color: #7e79795f;
+  margin: 0 auto;
+}
+
+.no-tasks {
+  text-align: center;
+  color: white;
+  font-size: 26px;
+  font-style: italic;
+  font-weight: bold;
+  padding: 45px;
+  background-color: #3564af;
+  border-radius: 16px;
+  width: 50%;
+  margin: 25px auto;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+  margin: 18px auto;
+  padding: 14px;
+  background: white;
+  border-radius: 16px;
+  background-color: #3564af;
+  transition: all 0.3s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(59, 130, 246, 0.2);
+}
+
+.task-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-left: 5%;
+  font-size: 20px;
+  color: white;
+}
+
+.completed {
+  text-decoration: line-through;
+  text-decoration-thickness: 3px;
+  text-decoration-color: black;
+  font-style: italic;
+  color: white;
+  opacity: 0.8;
+}
+
+.task-actions {
+  display: flex;
+  gap: 16px;
+  margin-right: 4%;
+}
+
+.complete-btn,
+.delete-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: large;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.complete-btn {
+  background: #10b981;
+  color: white;
+}
+
+.complete-btn:hover {
+  background: #059669;
+  transform: scale(1.05);
+  transition-duration: 0.3s;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+  transition-duration: 0.3s;
+}
+
+.progress-tracker {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 2.3rem;
+  background-color: #5856565f;
+}
+
+.progress-tracker p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  font-size: 1.4rem;
+  color: #3564af;
+}
+
+.progress-bar {
+  width: 50%;
+  height: 20px;
+  background-color: #3564af;
+  border-radius: 30px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.progress {
+  height: 100%;
+  background-color: #4caf50; /* Green color for the progress */
+  transition: width 0.4s ease;
+}
+
+.cls-btn {
+  display: flex;
+  justify-content: center;
+  background-color: #5856565f;
+}
+
+.cls-btn button {
+  padding: 10.5px;
+  width: 20%;
+  background-color: #dc2626;
+  font-size: 18px;
+  color: white;
+  border-radius: 18px;
+  border-style: none;
+}
+
+.cls-btn button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 18px 0 rgba(220, 38, 38, 0.6);
+  transition-duration: 0.3s;
+}
